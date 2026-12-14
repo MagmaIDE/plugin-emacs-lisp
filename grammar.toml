@@ -1,0 +1,4 @@
+# Tree-sitter grammar source for emacs-lisp
+repo = "https://github.com/Wilfred/tree-sitter-elisp"
+rev = "0cbf0906d9ee707c8c109422fba9cdd17ae13dcf"
+symbol = "tree_sitter_elisp"
